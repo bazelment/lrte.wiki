@@ -1,14 +1,11 @@
-Build Guide
-========================
-
-
-### 1. Check-out LRTE scripts:
+### 1. Check-out LRTE scripts
 
 ```
 git checkout https://github.com/mzhaom/lrte.git
 ```
 
 ### 2. Download the required tar-balls:
+
 ```
 cd lrte; TAR_DIR=upstream ./grte/download.sh
 ```
