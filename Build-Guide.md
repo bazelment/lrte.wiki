@@ -1,7 +1,7 @@
 ### 1. Check-out LRTE scripts
 
 ```
-git checkout https://github.com/mzhaom/lrte.git
+git clone https://github.com/mzhaom/lrte.git
 ```
 
 ### 2. Download the required tar-balls:
